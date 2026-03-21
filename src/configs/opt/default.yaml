@@ -1,0 +1,6 @@
+lr: 3e-4
+weight_decay: 0.01 
+warmup_steps: 10000 
+optimizer: adamw
+lr_scheduler: cosine
+grad_clip_norm: 1.0 

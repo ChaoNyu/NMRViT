@@ -1,0 +1,252 @@
+Compound/Filename,Formula,CAS#,Alternate Name,IR,MS,H-1,C-13,DEPT 45,DEPT 90,DEPT 135,COSY,HETCOR/HMQC,HMBC,NOESY,CI,Unnamed: 16,SMILES
+1_2_4_trimethyl_benzene,C9H12,95-63-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC(=C(C=C1)C)C
+1_2_dichlorobenzene,C6H4Cl2,95-50-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C(=C1)Cl)Cl
+1_2_dihydroxy_benzene,C6H6O2,120-80-9,catechol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C(=C1)O)O
+1_2_dimethyl_benzene,C8H10,95-47-6,o-xylene,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=CC=C1C
+1_2_propanediol,C3H8O2,57-55-6,propylene glycol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(CO)O
+1_3_5_trimethyl_benzene,C9H12,108-67-8,mesitylene,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC(=CC(=C1)C)C
+1_3_dihydroxy_benzene,C6H6O2,108-46-3,resorcinol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC(=CC(=C1)O)O
+1_3_dichlorobenzene,C6H4Cl2,541-73-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C1=CC(=CC(=C1)Cl)Cl
+1_3_propanediol,C3H8O2,504-63-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C(CO)CO
+1_4_dichlorobenzene,C6H4Cl2,106-46-7,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C1=CC(=CC=C1Cl)Cl
+1_4_dimethyl_benzene,C8H10,106-42-3,p-xylene,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=C(C=C1)C
+1_5_dichloropentane,C5H10Cl2,628-76-2,,,1.0,1,1.0,,,,,,,,,,C(CCCl)CCCl
+1_bromo_propane,C3H7Br,106-94-5,propyl bromide,,1.0,,,,,,,,,,,,CCCBr
+1_butanol,C4H10O,71-36-3,n-butyl alcohol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCO
+1_chloro_3_methyl_2_butene,C5H9Cl,503-60-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=CCCl)C
+1_decanol,C10H22O,112-30-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCO
+1_heptanol,C7H16O,111-70-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCO
+1_heptene_3_ol,C7H14O,4938-52-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,CCCCC(C=C)O
+1_hexanol,C6H14O,111-27-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCO
+1_hexene,C6H12,592-41-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC=C
+1_naphthol,C10H8O,90-15-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C2C(=C1)C=CC=C2O
+1_octanol,C8H18O,111-87-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCO
+1_octene,C8H16,111-66-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC=C
+1_pentanol,C5H12O,71-41-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCO
+1_pentene,C5H10,109-67-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC=C
+1_phenyl_ethanol,C8H10O,98-85-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C1=CC=CC=C1)O
+1_phenyl_ethyl acetate,C10H12O2,93-92-5,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C1=CC=CC=C1)OC(=O)C
+1_propanol,C3H8O,71-23-8,n-propyl alcohol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCO
+2_2_4_trimethyl_pentane,C8H18,540-84-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(C)(C)C
+2_3_butanedione,C4H6O2,431-03-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C(=O)C
+2_3_butane_diol,C4H10O2,513-85-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C(C)O)O
+2_4_6_tribromo_aniline,C6H4Br3N,147-82-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=C(C=C(C(=C1Br)N)Br)Br
+2_4_dimethyl_3_pentanol,C7H16O,600-36-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)C(C(C)C)O
+2_4_dimethyl_3_pentanone,C7H14O,565-80-0,diisopropyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C(=O)C(C)C
+2_4_dimethyl_aniline,C8H11N,95-68-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC(=C(C=C1)N)C
+2_4_pentanedione,C5H8O2,123-54-6,acetylacetone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)CC(=O)C
+2_5_hexanedione,C6H10O2,110-13-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)CCC(=O)C
+2_6_dimethyl_4_heptanone,C9H18O,108-83-8,isobutyl ketone or diisobutyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)CC(=O)CC(C)C
+2_6_dimethyl_aniline,C8H11N,87-62-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=C(C(=CC=C1)C)N
+2_amino_3_methyl_1_butanol,C5H13NO,2026-48-4,valinol,,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)C(CO)N
+2_bromobutane,C4H9Br,78-76-2,sec-butyl bromide,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)Br
+2_bromopropane,C3H7Br,75-26-3,isopropyl bromide,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)Br
+2_butane_amine,C4H11N,13952-84-6,sec-butylamine,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)N
+2_butanol,C4H10O,78-92-2,sec-butyl alcohol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)O
+2_butanone,C4H8O,78-93-3,methyl ethyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=O)C
+2_chloro_benzaldehyde,C7H5ClO,89-98-5,o-chlorobenzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C1=CC=C(C(=C1)C=O)Cl
+2_chloro_benzoic_acid,C7H5ClO2,118-91-2,o-chlorobenzoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C(=C1)C(=O)O)Cl
+2_ethoxyethanol,C4H10O2,110-80-5,glycol monoethyl ether,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOCCO
+2_ethoxyethyl_3_methylbutanoate,C9H18O3,1852054-81-9,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOCCOC(=O)CC(C)C
+2_ethyl_1_butanol,C6H14O,97-95-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(CC)CO
+2_ethylbutyl_3_methylbutanoate,C11H22O2,1862067-63-7,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(CC)COC(=O)CC(C)C
+2_ethylbutyl_acetate,C8H16O2,10031-87-5,2-ethylbutylethanoate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(CC)COC(=O)C
+2_ethylbutyl_butanoate,C10H20O2,74398-53-1,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)OCC(CC)CC
+2_ethylbutyl_heptanoate,C13H24O2,131141-67-8,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCCCCC(=O)OCC(CC)CC
+2_ethylbutyl_propionate,C8H16O2,90677-00-2,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(CC)COC(=O)CC
+2_heptanone,C7H14O,110-43-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCCCC(=O)C
+2_hexanol,C6H14O,626-93-7,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC(C)O
+2_hexanone,C6H12O,591-78-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC(=O)C
+2_hydroxy_benzoic acid,C7H6O3,69-72-7,salicylic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C(=C1)C(=O)O)O
+2_isopropyl_5_methyl_phenol,C10H14O,89-83-8,thymol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC(=C(C=C1)C(C)C)O
+2_methoxy_ethanol,C3H8O2,109-86-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,COCCO
+2_methyl_1_butanol,C5H12O,137-32-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)CO
+2_methyl_1_propanamine,C4H11N,78-81-9,isobutylamine,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CN
+2_methyl_1_pentanol,C6H14O,105-30-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(C)CO
+2_methyl_1_propanol,C4H10O,78-83-1,"isobutanol, isobutyl alcohol",1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CO
+2_methyl_2_butanol,C5H12O,75-85-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)(C)O
+2_methyl_2_propanamine,C4H11N,75-64-9,tert-butylamine,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)(C)N
+2_methyl_2_propanol,C4H10O,75-65-0,"tert-butanol, tert-butyl alcohol",1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)(C)O
+2_methyl_3_buten_2_ol,C5H10O,115-18-4,,,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)(C=C)O
+2_methyl_3_hexanone,C7H14O,73-12-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)C(C)C
+2_methyl_3_pentanone,C6H12O,565-69-5,ethyl isopropyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=O)C(C)C
+2_methyl_butanal,C5H10O,96-17-3,,1.0,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)C=O
+2_methyl_butanoic_acid,C5H10O2,116-53-0,,,1.0,,,,,,,,,,,,CCC(C)C(=O)O
+2_methyl_pentanal,C6H12O,123-15-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(C)C=O
+2_methyl_propanal,C4H8O,78-84-2,isobutyraldehyde,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C=O
+2_methyl_propanoic_acid,C4H8O2,79-31-2,isobutyric acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C(=O)O
+2_methyl_propanoic_anhydride,C8H14O3,97-72-3,isobutyric anhydride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C(=O)OC(=O)C(C)C
+2_methyl_pyridine,C6H7N,109-06-8,2-picoline,,1.0,1,1.0,,,,,,,,,,CC1=CC=CC=N1
+2_methylbutyl_3_methylbutanoate,C10H20O2,2445-77-4,2-methylbutyl isovalerate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)COC(=O)CC(C)C
+2_methylbutyl_acetate,C7H14O2,624-41-9,2-methylbutylethanoate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)COC(=O)C
+2_methylbutyl_butanoate,C9H18O2,51115-64-1,2-methylbutyl butyrate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)OCC(C)CC
+2_methylbutyl_heptanoate,C12H24O2,55195-33-0,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC(=O)OCC(C)CC
+2_methylbutyl_propanoate,C8H16O2,2438-20-2,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)COC(=O)CC
+2_methylpropyl_acetate,C6H12O2,110-19-0,isobutyl acetate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)COC(=O)C
+2_methylpropyl_butanoate,C8H16O2,539-90-2,isobutyl butyrate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)OCC(C)C
+2_octanol,C8H18O,123-96-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC(C)O
+2_octanone,C8H16O2,111-13-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC(=O)C
+2_pentanol,C5H12O,6032-29-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC(C)O
+2_pentanone,C5H10O,107-87-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)C
+2_pentene,C5H10,109-68-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCC=CC
+2_pentyl_propanoate,C8H16O2,54004-43-2,2-pentyl propionate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(C)OC(=O)CC
+2_propanamine,C3H9N,75-31-0,isopropylamine,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)N
+2_propanol,C3H8O,67-63-0,Isopropanol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)O
+3_3_dimethyl_2_butanone,C6H12O,75-97-8,pinacolone,,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(=O)C(C)(C)C
+3_5_heptanedione,C7H12O2,7424-54-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=O)CC(=O)CC
+3_chloro_2_methyl_1_propene,C4H7Cl,563-47-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=C)CCl
+3_chloro_2_pentene,C5H9Cl,34238-52-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=CC)Cl
+3_chlorobenzaldehyde,C7H5ClO,587-04-2,m-chlorobenzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C1=CC(=CC(=C1)Cl)C=O
+3_heptanone,C7H14O,106-35-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC(=O)CC
+3_hexanol,C6H14O,623-37-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(CC)O
+3_hydroxybutane_2_one,C4H8O2,513-86-0,acetoin,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C(=O)C)O
+3_methyl_1_butanol,C5H12O,123-51-3,isoamyl alcohol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)CCO
+3_methyl_2_butanone,C5H10O,563-80-4,methyl isopropyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C(=O)C
+3_methyl_3_buten_1_ol,C5H10O,763-32-6,,,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(=C)CCO
+3_methyl_3_pentanol,C6H14O,77-74-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(C)(CC)O
+3_methyl_butanal,C5H10O,590-86-3,isovaleraldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)CC=O
+3_methyl_butanoic_acid,C5H10O2,503-74-2,isovaleric acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(=O)O
+3_methyl_butanoic_anhydride,C10H18O3,1468-39-9,isovaleric anhydride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(=O)OC(=O)CC(C)C
+3_methyl_butanoyl_chloride,C5H9ClO,108-12-3,isovaleryl chloride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(C)CC(=O)Cl
+3_methylbutyl_2_methyl_propanoate,C9H18O2,2050-01-3,isoamyl isobutyrate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CCOC(=O)C(C)C
+3_methylbutyl_acetate,C7H14O2,123-92-2,Isoamyl acetate/isopentyl acetate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CCOC(=O)C
+3_nitrobenzoic acid,C7H5NO4,121-92-6,m-nitrobenzoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC(=CC(=C1)[N+](=O)[O-])C(=O)O
+3_pentanol,C5H12O,584-02-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(CC)O
+3_pentanone,C5H10O,96-22-0,ethyl ketone or diethyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=O)CC
+4_bromo_acetophenone,C8H7BrO,99-90-1,p-bromoacetophenone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C1=CC=C(C=C1)Br
+4_chloro_acetophenone,C8H7ClO,99-91-2,p-chloroacetophenone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C1=CC=C(C=C1)Cl
+4_chlorobenzaldehyde,C7H5ClO,104-88-1,p-chlorobenzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C1=CC(=CC=C1C=O)Cl
+4_ethoxy_benzaldehyde,C9H10O2,10031-82-0,p-ethoxybenzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC1=CC=C(C=C1)C=O
+4_heptanol,C7H16O,589-55-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(CCC)O
+4_heptanone,C7H14O,123-19-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC(=O)CCC
+4_methoxy_acetophenone,C9H10O2,100-06-1,p-methoxyacetophenone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C1=CC=C(C=C1)OC
+4_methoxy_benzaldehyde,C8H8O2,123-11-5,p-methoxybenzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,COC1=CC=C(C=C1)C=O
+4_methyl_2_pentanone,C6H12O,108-10-1,methyl isobutyl ketone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(=O)C
+4_methyl_2_pentanol,C6H14O,108-11-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(C)O
+4_methyl_acetophenone,C9H10O,122-00-9,p-methylacetophenone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=C(C=C1)C(=O)C
+4_methyl_benzaldehyde,C8H8O,104-87-0,"p-tolualdehyde, p-methylbenzaldehyde",1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=C(C=C1)C=O
+4_methyl_phenol,C7H8O,106-44-5,p-cresol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=C(C=C1)O
+4_nitro_aniline,C6H6N2O2,100-01-6,p-nitroaniline,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC(=CC=C1N)[N+](=O)[O-]
+6_methyl_3_heptene_trans,C8H16,66225-20-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,CCC=CCC(C)C
+6_methyl_5_hepten_2_ol,C8H16O,1569-60-4,,,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(CCC=C(C)C)O
+6_methyl_5_heptene_2_one,C8H14O,110-93-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=CCCC(=O)C)C
+acetaminophen,C8H8O2,103-90-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)NC1=CC=C(C=C1)O
+acetic acid,C2H4O2,64-19-7,ethanoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)O
+acetic_anhydride,C4H6O3,108-24-7,ethanoic anhydride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)OC(=O)C
+acetone,C3H6O,67-64-1,propanone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C
+acetophenone,C8H8O,98-86-2,1-phenyl-ethanone,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)C1=CC=CC=C1
+acetylsalicylic_acid,C9H8O4,50-78-2,aspirin,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)OC1=CC=CC=C1C(=O)O
+alanine_l,C3H7NO2,56-41-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C(=O)O)N
+allyl_butyl_ether,C7H14O,3739-64-8,1-(2-Propen-1-yloxy)butane,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCCOCC=C
+aniline,C6H7N,62-53-3,aminobenzene,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)N
+anthracene,C14H10,120-12-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C2C=C3C=CC=CC3=CC2=C1
+benzaldehyde,C7H6O,100-52-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)C=O
+benzene,C6H6,71-43-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=CC=C1
+benzil,C14H10O2,134-81-6,"1,2-diphenyl-1,2-ethanedione",1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)C(=O)C(=O)C2=CC=CC=C2
+benzoic_acid,C7H6O2,65-85-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)C(=O)O
+benzoin,C14H12O2,119-53-9,"2-hydroxy-1,2-diphenylethanone",1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)C(C(=O)C2=CC=CC=C2)O
+benzoyl_acetone,C10H10O2,93-91-4,"1-phenyl-1,3-butanedione",,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(=O)CC(=O)C1=CC=CC=C1
+benzyl_alcohol,C7H8O,100-51-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)CO
+benzylamine,C7H9N,100-46-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)CN
+bromobenzene,C6H5Br,108-86-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)Br
+butanal,C4H8,123-72-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC=O
+butane_doic_acid,C4H6O4,110-15-6,succinic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C(CC(=O)O)C(=O)O
+butanoic_acid,C4H8O2,107-92-6,butanoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC(=O)O
+butanoic_anhydride,C8H14O3,106-31-0,butanoic anhydride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC(=O)OC(=O)CCC
+butanoic_chloride,C4H7ClO,141-75-3,butanoyl chloride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCC(=O)Cl
+butyl_acetate,C6H12O2,123-86-4,butyl ethanoate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCOC(=O)C
+butyl_benzene,C10H14O,104-51-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC1=CC=CC=C1
+butyl_butanoate,C8H16O2,109-21-7,butyl butyrate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCOC(=O)CCC
+camphene,C10H16,79-92-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1(C2CCC(C2)C1=C)C
+chlorobenzene,C6H5Cl,108-90-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)Cl
+cinnamaldehyde_trans,C9H8O,14371-10-9,trans-3-phenyl-2-propenal,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,C1=CC=C(C=C1)C=CC=O
+cinnamic_acid_trans,C9H8O2,140-10-3,trans-3-phenyl-2-propenoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,C1=CC=C(C=C1)C=CC(=O)O
+citronellal (r ),C10H18O,2385-77-5,"(3R)-3,7-dimethyl-6-octenal",,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(CCC=C(C)C)CC=O
+citronellal (s),C10H18O,5949-05-3,"(3S)-3,7-dimethyl-6-octenal",,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CC(CCC=C(C)C)CC=O
+crotonaldehyde,C4H6O,4170-30-3,2-butenal,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC=CC=O
+crotonic_acid_trans,C4H6O2,107-93-7,2-butenoic acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC=CC(=O)O
+cyclohexanone,C6H10O,108-94-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1CCC(=O)CC1
+cyclopentanone,C5H8O,120-92-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1CCC(=O)C1
+decane,C10H22,124-18-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCC
+decyl_3_methylbutanoate,C15H30O2,72928-48-4,,,,1,1.0,1.0,1.0,1.0,,1.0,1.0,,,,CCCCCCCCCCOC(=O)CC(C)C
+decyl_acetate,C12H24O2,112-17-4,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCOC(=O)C
+decyl_butanoate,C14H28O2,5454-09-1,decyl butyrate,,,1,1.0,1.0,1.0,1.0,1.0,,1.0,,,,CCCCCCCCCCOC(=O)CCC
+decyl_propanoate,C13H26O2,5454-19-3,decyl propionate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCOC(=O)CC
+dichloromethane,CH2Cl2,75-09-2,methylene chloride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C(Cl)Cl
+diethyl_amine,C4H11N,109-89-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCNCC
+diethyl_ether,C4H10O,60-29-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOCC
+ethanal,C2H4O,75-07-0,acetaldehyde,,,1,1.0,,,,1.0,,,,,,CC=O
+ethanol,C2H6O,64-17-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCO
+ethanolamine,C2H7NO,141-43-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C(CO)N
+ethyl_3_methylbutanoate,C7H14O2,108-64-5,ethyl isovalerate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC(=O)CC(C)C
+ethyl_acetate,C4H8O2,141-78-6,ethyl ethanoate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC(=O)C
+ethyl_acetoacetate,C6H10O3,141-97-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC(=O)CC(=O)C
+ethyl_benzene,C8H10,100-41-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC1=CC=CC=C1
+ethyl_butanoate,C6H12O2,105-54-4,ethyl butyrate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCC(=O)OCC
+ethyl_cinnamate,C11H12O2,103-36-6,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCOC(=O)C=CC1=CC=CC=C1
+ethyl_crotonate_trans,C6H10O2,623-70-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC(=O)C=CC
+ethyl_formate,C3H6O2,109-94-4,ethyl methanoate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC=O
+ethyl_heptanoate,C9H18O2,106-30-9,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC(=O)OCC
+ethyl_propanoate,C5H10O2,105-37-3,ethyl_propionate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCC(=O)OCC
+ethyl_vanillin,C9H10O3,121-32-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC1=C(C=CC(=C1)C=O)O
+glutaric_acid,C5H8O4,110-94-1,"1,5-pentanedioic acid",,,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,C(CC(=O)O)CC(=O)O
+heptadecane,C17H36,629-78-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCCCCCCCC
+heptanal,C7H14O,111-71-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCCCCC=O
+heptane,C7H16,142-82-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC
+heptanoic acid,C7H14O2,111-14-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCC(=O)O
+hexadecane,C16H34,544-76-3,,,1.0,,,,,,,,,,1.0,,CCCCCCCCCCCCCCCC
+hexanal,C6H12O,66-25-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCC=O
+hexane,C6H14,110-54-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCC
+hexanoic_acid,C6H12O2,142-62-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCC(=O)O
+hexyl_3_methylbutanoate,C11H22O2,10032-13-0,hexyl isovalerate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCOC(=O)CC(C)C
+hexyl_acetate,C8H16O2,142-92-7,hexyl ethanoate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCOC(=O)C
+hexyl_butanoate,C10H20O2,2639-63-6,hexyl butyrate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCOC(=O)CCC
+ibuprofen,C13H18O2,15687-27-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+limonene_r,C10H16,5989-27-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,CC1=CCC(CC1)C(=C)C
+maleic_anhydride,C4H2O3,108-31-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC(=O)OC1=O
+methanol,CH4O,67-56-1,methyl alcohol,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CO
+menthol,C10H20O,89-78-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1CCC(C(C1)O)C(C)C
+methoxybenzene,C7H8O,100-66-3,anisole,,1.0,1,1.0,,,,,,,,,,COC1=CC=CC=C1
+methyl_2_chloro_propanoate,C4H7ClO2,17639-93-9,methyl_2_chloropropionante,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C(=O)OC)Cl
+methyl_3_methyl_butanoate,C6H12O2,556-24-1,methyl isovalerate,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)CC(=O)OC
+methyl_benzoate,C8H8O2,93-58-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,COC(=O)C1=CC=CC=C1
+methyl_salicylate,C8H8O3,119-36-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,COC(=O)C1=CC=CC=C1O
+n_benzyl_methyl_amine,C8H11N,103-67-3,N-methylbenzylamine,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CNCC1=CC=CC=C1
+n_methyl_aniline,C7H9N,100-61-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CNC1=CC=CC=C1
+n_n_diethyl_aniline,C10H15N,91-66-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCN(CC)C1=CC=CC=C1
+n_n_dimethyl_aniline,C8H11N,121-69-7,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CN(C)C1=CC=CC=C1
+napthalene,C10H8,91-20-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C2C=CC=CC2=C1
+nonadecane,C19H40,629-92-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCCCCCCCCCC
+nonane_n,C9H20,111-84-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCC
+octadecane,C18H38,593-45-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCCCCCCCCCCCC
+octane_n,C8H18,111-65-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCC
+octanoic_acid,C8H16O2,124-07-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCCCC(=O)O
+pentanoic_acid,C5H10O,109-52-4,valeric acid,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC(=O)O
+pamoic_acid,C23H16O6,130-85-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O
+pentanal,C5H10O,110-62-3,valeraldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCCCC=O
+pentane,C5H12,109-66-0,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCC
+pentyl_acetate,C7H14O2,628-63-7,amyl acetate,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCCCOC(=O)C
+phenacetin,C10H13NO2,62-44-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCOC1=CC=C(C=C1)NC(=O)C
+phenanthrene,C14H10,85-01-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0, ,,,C1=CC=C2C(=C1)C=CC3=CC=CC=C32
+phenol,C6H6O,108-95-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C(C=C1)O
+pinene_alpha,C10H16,80-56-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CCC2CC1C2(C)C
+pinene_beta,C10H16,127-91-3,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1,,,CC1(C2CCC(=C)C1C2)C
+propanal,C3H6O,123-38-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCC=O
+propanoic_acid,C3H6O2,79-09-4,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCC(=O)O
+propionic_anhydride,C6H10O3,123-62-6,propanoic anhydride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCC(=O)OC(=O)CC
+propionyl_chloride,C3H5ClO,79-03-8,propanoyl chloride,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,CCC(=O)Cl
+propyl_acetate,C5H10O2,109-60-4,,,,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCOC(=O)C
+propyl_amine,C3H9N,107-10-8,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CCCN
+pyridine,C5H5N,110-86-1,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=NC=C1
+saccharine,C7H5NO3S,81-07-2,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1=CC=C2C(=C1)C(=O)NS2(=O)=O
+sec_butyl_benzene,C10H14O,135-98-8,,,1.0,1,1.0,,,,,,,,,,CCC(C)C1=CC=CC=C1
+succinic_anhydride,C4H4O3,108-30-5,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,C1CC(=O)OC1=O
+t_butyl_benzene,C10H14O,98-06-6,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)(C)C1=CC=CC=C1
+theophylline,C7H8N4O2,58-55-9,,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CN1C2=C(C(=O)N(C1=O)C)NC=N2
+tributyl amine,C12H27N,102-82-9,,,1.0,,,,,,,,,,1.0,,CCCCN(CCCC)CCCC
+toluene,C7H8,108-88-3,methylbenzene,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC1=CC=CC=C1
+trichloro_ethylene,C2HCl3,79-01-6,trichloroethene,,1.0,1,1.0,,,,,,,,,,C(=C(Cl)Cl)Cl
+vanillin,C8H8O2,121-33-5,4-hydroxy-3-methoxy benzaldehyde,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,COC1=C(C=CC(=C1)C=O)O
+vanillin_acetate,C10H10O4,881-68-5,acetovanillin,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(=O)OC1=C(C=C(C=C1)C=O)OC
+vanillin_isobutyrate,C12H14O4,20665-85-4,isobutavan,1.0,1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,,CC(C)C(=O)OC1=C(C=C(C=C1)C=O)OC
+xanthine,C5H4N4O2,69-89-6,,1.0,1.0,"not soluble in Chloroform OR DMSO, no signal observed",,,,,,,,,,,C1=NC2=C(N1)C(=O)NC(=O)N2

@@ -1,0 +1,8 @@
+new_test_dir_prefix: rerank
+folder_name:
+  - FOLDER_TO_THE_MODEL
+dataset_args: 
+  root: DATASET_ROOT_OF_PREDICTIONS
+labeled_data: False
+ignore_val: True 
+avg_iso_atoms: False

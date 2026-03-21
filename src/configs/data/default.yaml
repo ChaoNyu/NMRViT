@@ -1,0 +1,8 @@
+# Please fill the values with your own data to run the code. 
+batch_size: 512
+h5_path: null
+train_index: null
+val_index: null
+test_index: null
+modalities: [spec_h]
+num_workers: 4
