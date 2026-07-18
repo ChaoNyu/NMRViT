@@ -69,21 +69,39 @@ The compounds CSV should contain one column for the molecule/file name and one c
 
 ## Run Prediction
 
-Trained model checkpoints will be provided at Zenodo after the paper is accepted. 
+The trained model checkpoints and their matching Hydra config files are available from Zenodo:
+
+- Zenodo: https://zenodo.org/records/21423825
+
+Each checkpoint should be used together with the `config.yaml` file for the same model. `src/test.py` expects a Hydra run-style directory containing `.hydra/config.yaml` and `checkpoints/best.ckpt`. For example, to prepare the HSQC model:
+
+```bash
+mkdir -p /path/to/NMRViT-HSQC/.hydra /path/to/NMRViT-HSQC/checkpoints
+cp /path/to/hydra_config/NMRViT-HSQC/config.yaml /path/to/NMRViT-HSQC/.hydra/config.yaml
+cp /path/to/NMRViT-HSQC.ckpt /path/to/NMRViT-HSQC/checkpoints/best.ckpt
+```
+
+Use the matching config folder for each downloaded checkpoint:
+
+- `NMRViT-H.ckpt` with `hydra_config/NMRViT-H/config.yaml`
+- `NMRViT-C.ckpt` with `hydra_config/NMRViT-C/config.yaml`
+- `NMRViT-CH.ckpt` with `hydra_config/NMRViT-CH/config.yaml`
+- `NMRViT-HSQC.ckpt` with `hydra_config/NMRViT-HSQC/config.yaml`
+- `NMRViT-CHHSQC.ckpt` with `hydra_config/NMRViT-CHHSQC/config.yaml`
 
 To run prediction on a dataset and generate `predictions.txt`, use commands like:
 
 ```bash
 python src/test.py \
-  --resume_dir /path/to/model_run_dir \
+  --resume_dir /path/to/NMRViT-HSQC \
   --save_predictions \
   data.h5_path=/path/to/dataset/spectra.h5 \
   data.test_index=/path/to/dataset/test_index.parquet \
   data.num_workers=10 \
-  data.modalities=[hsqc] \
-  model=hsqc
+  logging.log_dir=/path/to/test_outputs
 ```
-The generated predictions are optionally written to `predictions.txt` in the test log directory.
+
+The model architecture and default modality are loaded from the saved Hydra config, so use the config file that matches the checkpoint. The generated predictions are optionally written to `predictions.txt` in the test log directory.
 
 ## Rerank Predictions with CSTShift
 
