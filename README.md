@@ -2,13 +2,10 @@
 
 ## Introduction
 
-<!--
-Fill this section later with:
-- short paper introduction
-- paper link
-- main figure
--->
-This is the official implementation of the NMRViT model from "End-to-end Molecular Structure Elucidation from Multimodal NMR Spectra Images using Vision Transformers".
+This is the official implementation of the NMRViT model from ["End-to-end Molecular Structure Elucidation from Multimodal NMR Spectra Images using Vision Transformers"](https://pubs.rsc.org/sc/article/17/26/13072/1224026/End-to-end-molecular-structure-elucidation-from).
+
+![NMRViT table of contents figure](fig/NMRViT-toc.png)
+
 ## Environment Setup
 
 ```bash
@@ -155,4 +152,3 @@ python src/run.py \
   model.encoders.spec_h.patch_size=50 \
   model.encoders.spec_h.patch_dropout_prob=0.5
 ```
-
